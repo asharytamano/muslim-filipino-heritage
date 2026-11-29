@@ -146,3 +146,47 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
   .nav-dropdown summary { padding: 7px 8px; font-size: .82rem; }
   .dropdown-menu { left: 0; min-width: 220px; }
 }
+
+/* MFH contact form */
+.contact-form {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  border-radius: 9px;
+  padding: clamp(18px, 3vw, 28px);
+  margin: 20px 0 34px;
+  box-shadow: var(--shadow);
+}
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.form-field { display: flex; flex-direction: column; gap: 6px; }
+.form-field-full { grid-column: 1 / -1; }
+.form-field label { color: var(--green-deep); font-weight: 650; font-size: .94rem; }
+.form-field input, .form-field select, .form-field textarea {
+  width: 100%;
+  border: 1px solid #bfcac1;
+  border-radius: 5px;
+  padding: 11px 12px;
+  color: var(--ink);
+  background: #fff;
+  font: inherit;
+  line-height: 1.45;
+}
+.form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+  outline: 3px solid rgba(201,164,91,.28);
+  border-color: var(--gold);
+}
+.form-field textarea { resize: vertical; min-height: 150px; }
+.privacy-consent { margin: 20px 0 8px; }
+.privacy-consent label { display: flex; align-items: flex-start; gap: 10px; font-size: .91rem; }
+.privacy-consent input { margin-top: 7px; accent-color: var(--green); flex: 0 0 auto; }
+.form-submit { border: 0; cursor: pointer; font: inherit; }
+.form-submit:disabled { opacity: .65; cursor: wait; }
+.form-status { min-height: 1.5em; font-weight: 650; }
+.form-status.is-success { color: #17633f; }
+.form-status.is-error { color: #a12b25; }
+.form-trap { position: absolute; left: -5000px; width: 1px; height: 1px; overflow: hidden; }
+@media (max-width: 600px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .form-field-full { grid-column: auto; }
+  .contact-form { padding: 16px; }
+}
