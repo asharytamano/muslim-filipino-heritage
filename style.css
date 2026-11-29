@@ -52,7 +52,7 @@ a:hover { color: #98732e; }
   color: var(--white); padding: 78px 0 72px; border-bottom: 1px solid var(--gold);
 }
 .hero .eyebrow { color: var(--gold-light); text-transform: uppercase; letter-spacing: .19em; font-size: .76rem; font-weight: 700; }
-.hero h1 { font: 600 clamp(2.2rem, 6vw, 4.5rem)/1.08 Georgia, serif; letter-spacing: .025em; max-width: 900px; margin: 16px 0; }
+.hero h1 { color: var(--white); font: 600 clamp(2.2rem, 6vw, 4.5rem)/1.08 Georgia, serif; letter-spacing: .025em; max-width: 900px; margin: 16px 0; }
 .hero p { color: #e9eee9; max-width: 760px; font-size: 1.12rem; }
 .tagline { color: var(--gold-light) !important; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .86rem !important; }
 .container { padding: 48px 0 70px; }
